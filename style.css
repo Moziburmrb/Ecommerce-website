@@ -104,6 +104,9 @@ background: linear-gradient(
     font-size: 1.5em;
     border-radius: 10px;
     flex: 1;
+    box-shadow: -9px 2px 72px 0px rgba(0,0,0,0.75);
+-webkit-box-shadow: -9px 2px 72px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: -9px 2px 72px 0px rgba(0,0,0,0.75);
 }
 .categories-card:nth-child(1) {
     background: linear-gradient(
