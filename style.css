@@ -1,0 +1,213 @@
+/* common css */
+*{
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+}
+.container {
+max-width: 1280px;
+margin: auto;
+}
+.panda-btn{
+  background-color:#FF589B;
+  border-radius: 6px;
+  margin: 0;
+  padding: 14px 20px;
+  width: 168px;
+  height: 52px;
+  border: none;
+  font-weight: bold;
+}
+/* custom css */
+.categories {
+    margin: 64px auto;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+}
+.search-parent {
+    position: relative;
+    color: #f1f1f1;
+}
+.search-parent input[type="text"] {
+    background-color: rgb(241, 241, 241);
+    border-radius: 66px;
+    padding: 15px 30px;
+    /* padding: 10px; */
+    width: 508px;
+    border: none;
+}
+.search-parent i{
+    position: absolute;
+    top: 17px;
+    right: 20px;
+}
+.nav-items {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.nav-items li a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+}
+.banner {
+    background-color: rgba(254, 234, 233, 1);
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    align-items: center;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.banner h2 {
+color: rgba(31, 31, 31, 1);
+font-size: 56px;
+font-weight: 600;
+}
+.banner p {
+color: #4E4E4E;
+max-width: 456px;
+height: 97px;
+}
+
+.banner img {
+width: 402px;
+height: 378px;
+}
+.banner-price {
+color: #FF136F;
+font-size: 41px;
+font-weight: 500;
+margin-bottom: 0;
+display: inline block;
+}
+
+.categories-card-container {
+    display: flex;
+    gap: 26px;
+}
+.categories-card {
+background: linear-gradient(
+    151.85deg, rgba(255, 156, 53, 1),
+    rgba(255, 208, 25, 1) 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    color: white;
+    font-weight: bold;
+    font-size: 1.5em;
+    border-radius: 10px;
+    flex: 1;
+}
+.categories-card:nth-child(1) {
+    background: linear-gradient(
+    151.85deg, rgba(255, 156, 53, 1),
+    rgba(255, 208, 25, 1) 100%);
+}
+.categories-card:nth-child(2) {
+    background: linear-gradient(
+    180.00deg, rgba(255, 88, 155, 1),
+    rgba(255, 19, 111, 1) 100%);
+}
+.categories-card:nth-child(3) {
+    background: linear-gradient(
+    170.38deg, rgba(66, 137, 255, 1),
+    rgba(63, 7, 248, 1) 100%);
+}
+/* Shoe  and bag section */
+.shoes-backpack-parent {
+   background: rgb(244, 244, 244);
+}
+.shoes-backpack-section-title {
+    display: flex;
+    justify-content: space-between;
+}
+.shoes-backpack-section-title p {
+    color: rgba(255, 157, 0, 1);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+.shoe-section {
+    background: rgba(244, 244, 244, 1);
+    padding: 50px 0;
+}
+.shoe-card-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+.shoe-card {
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    padding: 25px;
+}
+.shoe-price {
+    display: block;
+    font-weight: 600;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.shoe-card img{
+    width: 330px;
+    height: 202px;
+}
+.shoe-card .panda-btn {
+    background: black;
+    color: white;
+}
+
+/* backpack */
+.backpack-card img {
+    width: 330px;
+    height: 202px;
+}
+.backpack-card-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.backpack-card {
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    padding: 25px;
+}
+
+.backpack-card .panda-btn {
+    background: black;
+    color: white;
+}
+
+/* contact us */
+
+.contact-us-parent {
+    background-color: #FFF2F1;
+    text-align: center;
+    padding: 25px 15px;
+    margin: 35px auto;
+}
+.contact-inp-btn-parent {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.contact-inp-btn-parent input{
+    border: none;
+    padding: 15px 152px;
+}
+.contact-inp-btn-parent .panda-btn {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
